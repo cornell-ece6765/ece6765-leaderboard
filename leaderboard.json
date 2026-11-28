@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-11-27T14:02:08Z",
+  "updated_at": "2026-11-28T14:12:14Z",
   "teams": [
     {
       "team": "team-01",
@@ -96,28 +96,28 @@
     {
       "team": "team-08",
       "name": "team-08",
-      "score": 5.8132,
+      "score": 6.421,
       "traces": {
-        "short-query-answerable": 7.6416,
-        "long-query-answerable": 7.6856,
-        "short-query-unanswerable": 7.2329,
-        "long-query-unanswerable": 2.6883
+        "short-query-answerable": 6.2892,
+        "long-query-answerable": 6.1754,
+        "short-query-unanswerable": 6.6771,
+        "long-query-unanswerable": 6.5548
       },
-      "counted_updates": 1,
-      "last_counted": "2026-11-23"
+      "counted_updates": 2,
+      "last_counted": "2026-11-28"
     },
     {
       "team": "team-09",
       "name": "team-09",
-      "score": 34.0959,
+      "score": 53.6452,
       "traces": {
-        "short-query-answerable": 35.5513,
-        "long-query-answerable": 29.9006,
-        "short-query-unanswerable": 34.0246,
-        "long-query-unanswerable": 37.3663
+        "short-query-answerable": 58.4303,
+        "long-query-answerable": 49.2597,
+        "short-query-unanswerable": 52.7369,
+        "long-query-unanswerable": 54.5607
       },
-      "counted_updates": 5,
-      "last_counted": "2026-11-26"
+      "counted_updates": 6,
+      "last_counted": "2026-11-28"
     },
     {
       "team": "team-10",
@@ -174,15 +174,15 @@
     {
       "team": "team-14",
       "name": "team-14",
-      "score": 0,
+      "score": 3.4268,
       "traces": {
-        "short-query-answerable": 0,
-        "long-query-answerable": 0,
-        "short-query-unanswerable": 0,
-        "long-query-unanswerable": 0
+        "short-query-answerable": 9.3258,
+        "long-query-answerable": 8.9948,
+        "short-query-unanswerable": 8.9215,
+        "long-query-unanswerable": 0.1843
       },
-      "counted_updates": 0,
-      "last_counted": null
+      "counted_updates": 1,
+      "last_counted": "2026-11-28"
     },
     {
       "team": "team-15",
