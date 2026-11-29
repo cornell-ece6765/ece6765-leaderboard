@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "updated_at": "2026-11-28T14:12:14Z",
+  "updated_at": "2026-11-29T14:00:35Z",
   "teams": [
     {
       "team": "team-01",
       "name": "team-01",
-      "score": 30.482,
+      "score": 37.3558,
       "traces": {
-        "short-query-answerable": 32.8395,
-        "long-query-answerable": 31.5389,
-        "short-query-unanswerable": 29.1147,
-        "long-query-unanswerable": 28.6299
+        "short-query-answerable": 39.0271,
+        "long-query-answerable": 38.1587,
+        "short-query-unanswerable": 36.5352,
+        "long-query-unanswerable": 35.7899
       },
-      "counted_updates": 4,
-      "last_counted": "2026-11-26"
+      "counted_updates": 5,
+      "last_counted": "2026-11-29"
     },
     {
       "team": "team-02",
@@ -96,15 +96,15 @@
     {
       "team": "team-08",
       "name": "team-08",
-      "score": 6.421,
+      "score": 6.5903,
       "traces": {
-        "short-query-answerable": 6.2892,
-        "long-query-answerable": 6.1754,
-        "short-query-unanswerable": 6.6771,
-        "long-query-unanswerable": 6.5548
+        "short-query-answerable": 6.4135,
+        "long-query-answerable": 6.2406,
+        "short-query-unanswerable": 6.9632,
+        "long-query-unanswerable": 6.7685
       },
-      "counted_updates": 2,
-      "last_counted": "2026-11-28"
+      "counted_updates": 3,
+      "last_counted": "2026-11-29"
     },
     {
       "team": "team-09",
@@ -135,28 +135,28 @@
     {
       "team": "team-11",
       "name": "team-11",
-      "score": 0,
+      "score": 1.9104,
       "traces": {
-        "short-query-answerable": 0,
-        "long-query-answerable": 0,
-        "short-query-unanswerable": 0,
-        "long-query-unanswerable": 0
+        "short-query-answerable": 5.4466,
+        "long-query-answerable": 5.3015,
+        "short-query-unanswerable": 4.8864,
+        "long-query-unanswerable": 0.0944
       },
-      "counted_updates": 0,
-      "last_counted": null
+      "counted_updates": 1,
+      "last_counted": "2026-11-29"
     },
     {
       "team": "team-12",
       "name": "team-12",
-      "score": 3.3522,
+      "score": 11.5714,
       "traces": {
-        "short-query-answerable": 8.9133,
-        "long-query-answerable": 9.0178,
-        "short-query-unanswerable": 8.6734,
-        "long-query-unanswerable": 0.1811
+        "short-query-answerable": 13.4431,
+        "long-query-answerable": 13.0254,
+        "short-query-unanswerable": 10.4644,
+        "long-query-unanswerable": 9.7845
       },
-      "counted_updates": 1,
-      "last_counted": "2026-11-24"
+      "counted_updates": 2,
+      "last_counted": "2026-11-29"
     },
     {
       "team": "team-13",
@@ -174,15 +174,15 @@
     {
       "team": "team-14",
       "name": "team-14",
-      "score": 3.4268,
+      "score": 8.9522,
       "traces": {
-        "short-query-answerable": 9.3258,
-        "long-query-answerable": 8.9948,
-        "short-query-unanswerable": 8.9215,
-        "long-query-unanswerable": 0.1843
+        "short-query-answerable": 9.1595,
+        "long-query-answerable": 9.0899,
+        "short-query-unanswerable": 8.8632,
+        "long-query-unanswerable": 8.7037
       },
-      "counted_updates": 1,
-      "last_counted": "2026-11-28"
+      "counted_updates": 2,
+      "last_counted": "2026-11-29"
     },
     {
       "team": "team-15",
