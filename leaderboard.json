@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-02T00:00:24Z",
+  "updated_at": "2026-12-02T14:00:14Z",
   "teams": [
     {
       "team": "team-01",
@@ -57,15 +57,15 @@
     {
       "team": "team-05",
       "name": "team-05",
-      "score": 10.6026,
+      "score": 12.1374,
       "traces": {
-        "short-query-answerable": 13.6193,
-        "long-query-answerable": 7.0622,
-        "short-query-unanswerable": 11.6956,
-        "long-query-unanswerable": 11.2338
+        "short-query-answerable": 13.5437,
+        "long-query-answerable": 11.5668,
+        "short-query-unanswerable": 12.1133,
+        "long-query-unanswerable": 11.4365
       },
-      "counted_updates": 2,
-      "last_counted": "2026-12-01"
+      "counted_updates": 3,
+      "last_counted": "2026-12-02"
     },
     {
       "team": "team-06",
@@ -96,15 +96,15 @@
     {
       "team": "team-08",
       "name": "team-08",
-      "score": 12.6879,
+      "score": 20.1918,
       "traces": {
-        "short-query-answerable": 12.21,
-        "long-query-answerable": 14.2953,
-        "short-query-unanswerable": 12.0781,
-        "long-query-unanswerable": 12.2927
+        "short-query-answerable": 23.0936,
+        "long-query-answerable": 20.9075,
+        "short-query-unanswerable": 18.7553,
+        "long-query-unanswerable": 18.3562
       },
-      "counted_updates": 5,
-      "last_counted": "2026-12-01"
+      "counted_updates": 6,
+      "last_counted": "2026-12-02"
     },
     {
       "team": "team-09",
@@ -148,15 +148,15 @@
     {
       "team": "team-12",
       "name": "team-12",
-      "score": 29.6698,
+      "score": 33.565,
       "traces": {
-        "short-query-answerable": 30.6327,
-        "long-query-answerable": 30.4355,
-        "short-query-unanswerable": 30.5039,
-        "long-query-unanswerable": 27.2482
+        "short-query-answerable": 34.3423,
+        "long-query-answerable": 33.6299,
+        "short-query-unanswerable": 33.6473,
+        "long-query-unanswerable": 32.6619
       },
-      "counted_updates": 4,
-      "last_counted": "2026-12-01"
+      "counted_updates": 5,
+      "last_counted": "2026-12-02"
     },
     {
       "team": "team-13",
